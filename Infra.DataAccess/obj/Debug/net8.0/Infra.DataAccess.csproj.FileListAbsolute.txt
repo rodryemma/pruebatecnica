@@ -1,0 +1,11 @@
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\bin\Debug\net8.0\Infra.DataAccess.deps.json
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\bin\Debug\net8.0\Infra.DataAccess.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\bin\Debug\net8.0\Infra.DataAccess.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.AssemblyInfoInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.AssemblyInfo.cs
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.csproj.CoreCompileInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\refint\Infra.DataAccess.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\Infra.DataAccess.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Infra.DataAccess\obj\Debug\net8.0\ref\Infra.DataAccess.dll

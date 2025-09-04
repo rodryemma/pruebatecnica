@@ -1,0 +1,11 @@
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\bin\Debug\net8.0\Modal.Services.deps.json
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\bin\Debug\net8.0\Modal.Services.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\bin\Debug\net8.0\Modal.Services.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.AssemblyInfoInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.AssemblyInfo.cs
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.csproj.CoreCompileInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\refint\Modal.Services.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\Modal.Services.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Modal.Services\obj\Debug\net8.0\ref\Modal.Services.dll

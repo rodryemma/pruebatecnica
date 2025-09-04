@@ -1,0 +1,11 @@
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\bin\Debug\net8.0\Application.deps.json
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\bin\Debug\net8.0\Application.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\bin\Debug\net8.0\Application.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.GeneratedMSBuildEditorConfig.editorconfig
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.AssemblyInfoInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.AssemblyInfo.cs
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.csproj.CoreCompileInputs.cache
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\refint\Application.dll
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\Application.pdb
+Z:\Media\Repos\Programas NET\PruebaTecnica\Application\obj\Debug\net8.0\ref\Application.dll
